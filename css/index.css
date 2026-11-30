@@ -1,5 +1,12 @@
 @import url('https://fonts.googleapis.com/css2?family=Afacad+Flux:wght@100..1000&display=swap');
 
+@font-face {
+    font-family: 'AngelaTing';
+    src: url('../font/LTCosmetic/LT\ Cosmetic-v3.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
 :root {
 
     /* Color */
@@ -8,8 +15,7 @@
     --color-text-second: #66675F;
     --color-text-accent: #7D6442;
     --color-text-inverse: #FFFCF6;
-    --color-border: #382409;
-    --color-action-primary: #382409;
+
 
     /* Spacing */
     --space-4: .25rem;
@@ -35,7 +41,7 @@
 
     /* Fonts (grosor / tamaño / interlineado / familia)*/
     --font-display: 400 clamp(3rem, 6vw, 4rem)/1.125 "Afacad Flux", sans-serif;       
-    --font-h1: 400 clamp(2rem, 4vw, 2.5rem)/1.2 "Afacad Flux", sans-serif;             
+    --font-h1: 400 clamp(6rem, 8vw, 3rem)/1.2 "AngelaTing", sans-serif;             
     --font-h2: 400 clamp(1.5rem, 3.5vw, 2rem)/1.25 "Afacad Flux", sans-serif;          
     --font-h2-strong: 700 clamp(1.5rem, 3.5vw, 2rem)/1.25 "Afacad Flux", sans-serif;   
     --font-h3: 400 clamp(1.25rem, 3vw, 1.5rem)/1.333 "Afacad Flux", sans-serif;       
@@ -43,7 +49,9 @@
     --font-p: 400 1rem/1.5 "Afacad Flux", sans-serif;                                 
     --font-xs: 400 .875rem/1.4286 "Afacad Flux", sans-serif;                       
     --font-s: 600 .875rem/1.4286 "Afacad Flux", sans-serif;                 
-    --font-caption: 400 .75rem/1.333 "Afacad Flux", sans-serif;                        
+    --font-caption: 400 .75rem/1.333 "Afacad Flux", sans-serif;  
+    --font-logo:400 clamp(1rem, 2vw, 2.5rem)/1.2 "AngelaTing", sans-serif;   
+    --font-footer: .625rem/1.333 "Afacad Flux", sans-serif;                
 }
 
 
@@ -89,6 +97,7 @@ ul, ol {
 
 h1, .heading-h1 { 
     font: var(--font-h1); 
+    color: var(--color-text);
 }
 
 h2, .heading-h2 { 
@@ -103,6 +112,11 @@ h3, .heading-h3 {
     font: var(--font-h3); 
 }
 
+h4, .heading-h4{
+    font: var(--font-logo);
+    color: #382409;
+}
+
 .font-body-lg { 
     font: var(--font-body-lg); 
 }
@@ -113,6 +127,10 @@ p, span, li, .font-p {
 
 a, .font-link { 
     font: var(--font-small); 
+}
+
+.font_footer {
+    font: var(--font-footer);
 }
 
 .font-caption { 
@@ -143,21 +161,13 @@ a, .font-link {
     display: flex;
     align-items: center;
     justify-content: space-between; 
-    padding: var(--space-8) var(--space-64);
+    padding: var(--space-16) var(--space-64);
     align-self: stretch;
 
     max-width: var(--size-canvas);
     margin: 0 auto;
 }
 
-.header__logo img {
-    max-width: 4rem;
-}
-
-.nav_block {
-    
-  
-}
 
 .nav__link {
     display: flex;
@@ -166,4 +176,105 @@ a, .font-link {
 }
 
 /************************ HERO *****************************/
+
+.hero{
+    max-width: var(--size-canvas);
+    margin: 0 auto;
+    padding: 0;
+}
+
+.hero__background{
+    display: flex;
+    min-height: 80vh;
+
+    background:url("../media/home.webp");
+    background-position: center ;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.hero__block{
+    
+    display: flex;
+    flex-direction: column;
+    color: var(--color-text);
+    align-items: start;
+    justify-content: start;
+    padding: var(--space-128) 365px var(--space-128) var(--space-32);
+
+}
+
+
 /************************ FOOTER *****************************/
+.footer {
+    margin: 0 auto;
+    padding: 0;
+    
+}
+.footer__block{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  
+    padding: var(--space-32);
+    gap: var(--size-footer);
+
+} 
+
+.footer__logo{
+    font-size: 60px;
+    color: var(--color-text);
+}
+.footer__info{
+    display: flex;
+    flex-direction: column;
+    align-items: end;
+    font-size: 10px;
+    gap: var(--space-8);
+}
+.footer__social{
+    display: flex;
+    align-items: center;
+    gap: 23px;
+    font-size: 10px;
+}
+
+/************************ ABOUT *****************************/
+
+.about{
+
+}
+.about__block{
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    padding: var(--space-64);
+    
+}
+.about__info{
+    display: flex;
+    flex-direction: column;
+}
+.about__title{
+    display: flex
+    gap:var(var(--space-16)) ;
+}
+.about__name{
+    font: var(--font-h1);
+}
+.about__info__text{
+
+}
+.about__skills{
+
+
+}
+.about__icon{
+    display: flex;
+    justify-content: center;
+    gap: var(--space-24);
+    
+}
+.about__image{
+
+}
