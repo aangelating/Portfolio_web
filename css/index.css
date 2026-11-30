@@ -138,72 +138,32 @@ a, .font-link {
     margin: 0 auto;
 }
 
-
-/* HEADER */
+/************************ HEADER *****************************/
 .header {
     display: flex;
     align-items: center;
-    justify-content: space-between;
+    justify-content: space-between; 
     padding: var(--space-8) var(--space-64);
-    background-color: var(--color-bg-page);
+    align-self: stretch;
 
     max-width: var(--size-canvas);
-    margin: auto;
+    margin: 0 auto;
 }
 
-.angela_logo_header {
-    max-width: 10rem; 
+.header__logo img {
+    max-width: 4rem;
 }
 
-.nav__menu {
- 
+.nav_block {
+    
+  
+}
 
+.nav__link {
     display: flex;
     align-items: center;
     gap: var(--space-64);
-
 }
 
-.menu__link {
-    color: var(--color-text-accent);
-
-     &:hover{
-        color: var(--color-text-primary);
-    }
-}
-
-.icono__menu__mobile__tablet{
-    display: none;
-    
-@media (max-width:768px){
-    display: inline-block;
-}
-
-}
-
-.nav__menu{
-    display: flex;
-    
-
-}
-
-@media (max-width: 768px) {
-.nav__menu{
-    display: none;
-}
-
-}
-
-.hero {
-    
-
-}
-.hero__background {
-
-}
-.hero__block {
-
-}
-.angela__logo_hero {
-
-}
+/************************ HERO *****************************/
+/************************ FOOTER *****************************/
