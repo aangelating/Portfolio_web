@@ -319,13 +319,21 @@ a, .font-link {
     flex-direction: column;
 }
 
-.form__field{
-    display: flex;
+.form__field__name__surname{
+    display: flex; 
+    gap: var(--space-32);
 
 }
+
+.form__field{
+    display: flex;
+    
+}
 .contact__required{
+    
 
 }
 .button__send{
+   
 
 }
