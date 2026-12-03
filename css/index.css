@@ -1,339 +1,496 @@
 @import url('https://fonts.googleapis.com/css2?family=Afacad+Flux:wght@100..1000&display=swap');
 
 @font-face {
-    font-family: 'AngelaTing';
-    src: url('../font/LTCosmetic/LT\ Cosmetic-v3.ttf') format('truetype');
-    font-weight: normal;
-    font-style: normal;
+  font-family: 'AngelaTing';
+  src: url('../font/LTCosmetic/LT\ Cosmetic-v3.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
 }
 
 :root {
 
-    /* Color */
-    --color-bg-page: #FFF8F0;
-    --color-text: #382409;
-    --color-text-second: #66675F;
-    --color-text-accent: #7D6442;
-    --color-text-inverse: #FFFCF6;
+  /* Color */
+  --color-bg-page: #FFF8F0;
+  --color-text: #382409;
+  --color-text-second: #66675F;
+  --color-text-accent: #7D6442;
+  --color-text-inverse: #FFFCF6;
 
 
-    /* Spacing */
-    --space-4: .25rem;
-    --space-8: .5rem;
-    --space-16: 1rem;
-    --space-24: 1.5rem;
-    --space-32: 2rem;
-    --space-48: 3rem;
-    --space-64: 4rem;
-    --space-96: 6rem;
-    --space-128: 8rem;
+  /* Spacing */
+  --space-4: .25rem;
+  --space-8: .5rem;
+  --space-16: 1rem;
+  --space-24: 1.5rem;
+  --space-32: 2rem;
+  --space-48: 3rem;
+  --space-64: 4rem;
+  --space-96: 6rem;
+  --space-128: 8rem;
 
-    /* Sizes */
-    --size-canvas: 90rem;             /* 1440px */
-    --size-container: 82rem;          /* 1312px */
-    --size-container-narrow: 64rem;   /* 1024px */
-    --size-header: 8rem;              /* 128px */
-    --size-footer: 6rem;              /* 96px */
+  /* Sizes */
+  --size-canvas: 90rem;
+  /* 1440px */
+  --size-container: 82rem;
+  /* 1312px */
+  --size-container-narrow: 64rem;
+  /* 1024px */
+  --size-header: 8rem;
+  /* 128px */
+  --size-footer: 6rem;
+  /* 96px */
 
-    /* Radius */
-    --radius-sm: .25rem;
-    --radius-md: .5rem;
+  /* Radius */
+  --radius-sm: .25rem;
+  --radius-md: .5rem;
 
-    /* Fonts (grosor / tamaño / interlineado / familia)*/
-    --font-display: 400 clamp(3rem, 6vw, 4rem)/1.125 "Afacad Flux", sans-serif;       
-    --font-h1: 400 clamp(6rem, 8vw, 3rem)/1.2 "AngelaTing", sans-serif;             
-    --font-h2: 400 clamp(1.5rem, 3.5vw, 2rem)/1.25 "Afacad Flux", sans-serif;          
-    --font-h2-strong: 700 clamp(1.5rem, 3.5vw, 2rem)/1.25 "Afacad Flux", sans-serif;   
-    --font-h3: 400 clamp(1.25rem, 3vw, 1.5rem)/1.333 "Afacad Flux", sans-serif;       
-    --font-body-lg: 400 1.25rem/1.4 "Afacad Flux", sans-serif;                        
-    --font-p: 400 1rem/1.5 "Afacad Flux", sans-serif;                                 
-    --font-xs: 400 .875rem/1.4286 "Afacad Flux", sans-serif;                       
-    --font-s: 600 .875rem/1.4286 "Afacad Flux", sans-serif;                 
-    --font-caption: 400 .75rem/1.333 "Afacad Flux", sans-serif;  
-    --font-logo:400 clamp(1rem, 2vw, 2.5rem)/1.2 "AngelaTing", sans-serif;   
-    --font-footer: .625rem/1.333 "Afacad Flux", sans-serif;                
+  /* Fonts (grosor / tamaño / interlineado / familia)*/
+  --font-display: 400 clamp(3rem, 6vw, 4rem)/1.125 "Afacad Flux", sans-serif;
+  --font-h1: 400 clamp(6rem, 8vw, 3rem)/1.2 "AngelaTing", sans-serif;
+  --font-h2: 400 clamp(1.5rem, 3.5vw, 2rem)/1.25 "Afacad Flux", sans-serif;
+  --font-h2-strong: 700 clamp(1.5rem, 3.5vw, 2rem)/1.25 "Afacad Flux", sans-serif;
+  --font-h3: 400 clamp(1.25rem, 3vw, 1.5rem)/1.333 "Afacad Flux", sans-serif;
+  --font-body-lg: 400 1.25rem/1.4 "Afacad Flux", sans-serif;
+  --font-p: 400 1rem/1.5 "Afacad Flux", sans-serif;
+  --font-xs: 400 .875rem/1.4286 "Afacad Flux", sans-serif;
+  --font-s: 600 .875rem/1.4286 "Afacad Flux", sans-serif;
+  --font-caption: 400 .75rem/1.333 "Afacad Flux", sans-serif;
+  --font-logo: 400 clamp(1rem, 2vw, 2.5rem)/1.2 "AngelaTing", sans-serif;
+  --font-footer: .625rem/1.333 "Afacad Flux", sans-serif;
 }
 
 
 /******** GENERAL ********/
 
 * {
-    padding: 0;
-    margin: 0;
-    box-sizing: border-box;
-    font-family: "Afacad Flux", sans-serif;
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: "Afacad Flux", sans-serif;
 }
 
 html {
-    scroll-behavior: smooth;
+  scroll-behavior: smooth;
 }
 
 body {
-    background-color: var(--color-bg-page);
-    color: var(--color-text-primary);
-    font: var(--font-p);
+  background-color: var(--color-bg-page);
+  color: var(--color-text-primary);
+  font: var(--font-p);
 }
 
 img {
-    display: block;
-    max-width: 100%;
-    object-fit: cover;
+  display: block;
+  max-width: 100%;
+  object-fit: cover;
 }
 
 a {
-    color: inherit;
-    text-decoration: none;
+  color: inherit;
+  text-decoration: none;
 }
 
-ul, ol {
-    list-style: none;
+ul,
+ol {
+  list-style: none;
 }
 
 /************************ TYPOGRAPHY *****************************/
 
-.heading-display { 
-    font: var(--font-display); 
+.heading-display {
+  font: var(--font-display);
 }
 
-h1, .heading-h1 { 
-    font: var(--font-h1); 
-    color: var(--color-text);
+h1,
+.heading-h1 {
+  font: var(--font-h1);
+  color: var(--color-text);
 }
 
-h2, .heading-h2 { 
-    font: var(--font-h2); 
+h2,
+.heading-h2 {
+  font: var(--font-h2);
 }
 
-.heading-h2--strong { 
-    font: var(--font-h2-strong); 
+.heading-h2--strong {
+  font: var(--font-h2-strong);
 }
 
-h3, .heading-h3 { 
-    font: var(--font-h3); 
+h3,
+.heading-h3 {
+  font: var(--font-h3);
 }
 
-h4, .heading-h4{
-    font: var(--font-logo);
-    color: #382409;
+h4,
+.heading-h4 {
+  font: var(--font-logo);
+  color: #382409;
 }
 
-.font-body-lg { 
-    font: var(--font-body-lg); 
+.font-body-lg {
+  font: var(--font-body-lg);
 }
 
-p, span, li, .font-p { 
-    font: var(--font-p); 
+p,
+span,
+li,
+.font-p {
+  font: var(--font-p);
 }
 
-a, .font-link { 
-    font: var(--font-small); 
+a,
+.font-link {
+  font: var(--font-small);
 }
 
 .font_footer {
-    font: var(--font-footer);
+  font: var(--font-footer);
 }
 
-.font-caption { 
-    font: var(--font-caption); 
+.font-caption {
+  font: var(--font-caption);
 }
 
-.text-secondary { 
-    color: var(--color-text-secondary); 
+.text-secondary {
+  color: var(--color-text-secondary);
 }
 
-.text-accent { 
-    color: var(--color-text-accent); 
+.text-accent {
+  color: var(--color-text-accent);
 }
 
 .block {
-    max-width: var(--size-block);
-    margin: 0 auto;
+  max-width: var(--size-block);
+  margin: 0 auto;
 }
 
 .section {
-    padding: var(--size-lg) var(--size-sm);
-    max-width: var(--size-canvas);
-    margin: 0 auto;
+  padding: var(--size-lg) var(--size-sm);
+  max-width: var(--size-canvas);
+  margin: 0 auto;
 }
 
 /************************ HEADER *****************************/
 .header {
-    display: flex;
-    align-items: center;
-    justify-content: space-between; 
-    padding: var(--space-16) var(--space-64);
-    align-self: stretch;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--space-16) var(--space-64);
+  align-self: stretch;
 
-    max-width: var(--size-canvas);
-    margin: 0 auto;
+  max-width: var(--size-canvas);
+  margin: 0 auto;
 }
 
 
 .nav__link {
-    display: flex;
-    align-items: center;
-    gap: var(--space-64);
-    font-size: 15px;
+  display: flex;
+  align-items: center;
+  gap: var(--space-64);
+  font-size: 15px;
 }
 
 /************************ HERO *****************************/
 
-.hero{
-    max-width: var(--size-canvas);
-    margin: 0 auto;
-    padding: 0;
+.hero {
+  max-width: var(--size-canvas);
+  margin: 0 auto;
+  padding: 0;
 }
 
-.hero__background{
-    display: flex;
-    min-height: 80vh;
+.hero__background {
+  display: flex;
+  min-height: 80vh;
 
-    background:url("../media/home.webp");
-    background-position: center ;
-    background-repeat: no-repeat;
-    background-size: cover;
+  background: url("../media/home.webp");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
 }
 
-.hero__block{
-    
-    display: flex;
-    flex-direction: column;
-    color: var(--color-text);
-    align-items: start;
-    justify-content: start;
-    padding: var(--space-128) 365px var(--space-128) var(--space-32);
+.hero__block {
+
+  display: flex;
+  flex-direction: column;
+  color: var(--color-text);
+  align-items: start;
+  justify-content: start;
+  padding: var(--space-128) 365px var(--space-128) var(--space-32);
 
 }
 
 
 /************************ FOOTER *****************************/
 .footer {
-    margin: 0 auto;
-    padding: 0;
-    
-}
-.footer__block{
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-  
-    padding: var(--space-32);
-    gap: var(--size-footer);
+  margin: 0 auto;
+  padding: 0;
 
-} 
+}
 
-.footer__logo{
-    font-size: 60px;
-    color: var(--color-text);
+.footer__block {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: var(--space-32);
+  gap: var(--size-footer);
+
 }
-.footer__info{
-    display: flex;
-    flex-direction: column;
-    align-items: end;
-    font-size: 10px;
-    gap: var(--space-8);
+
+.footer__logo {
+  font-size: 60px;
+  color: var(--color-text);
 }
-.footer__social{
-    display: flex;
-    align-items: center;
-    gap: 23px;
-    font-size: 10px;
+
+.footer__info {
+  display: flex;
+  flex-direction: column;
+  align-items: end;
+  font-size: 10px;
+  gap: var(--space-8);
 }
+
+.footer__social {
+  display: flex;
+  align-items: center;
+  gap: 23px;
+  font-size: 10px;
+}
+
 
 /************************ ABOUT *****************************/
 
-.about__block{
-    display: flex;
-    justify-content: space-between;
-    align-items: flex-end;
-    padding: var(--space-64);
+.about-page {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-128);
+  padding: var(--space-64) var(--space-64) var(--space-96);
+}
+
+.about {
+  width: 100%;
+}
+
+.about__block {
+  display: flex;
+  align-items: flex-end;
+  gap: var(--space-64);
+  width: min(100%, 1024px);
+  margin: 0 auto;
+}
+
+.about__info {
+  display: flex;
+  flex: 1 1 0;
+  min-width: 0;
+  height: 563px;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.about__title {
+  width: 100%;
+  color: var(--color-text);
+}
+
+.about__name {
+  margin-bottom: 0;
+  font: var(--font-h1);
+}
+
+.about__role {
+  font: var(--font-h3);
+  color: var(--color-text);
+}
+
+.about__info__text {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-16);
+  width: 100%;
+  color: var(--color-text);
+}
+
+.about__skills {
+  display: flex;
+  width: min(100%, 480px);
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-24);
+  padding: 0;
+}
+
+.about__icon, .about__social {
+  display: flex;
+  align-items: center;
+}
+
+.about__icon {
+  justify-content: space-between;
+  width: 100%;
+  color: var(--color-text);
+}
+
+.about__icon i {
+  font-size: 24px;
+}
+
+.about__social {
+  justify-content: center;
+  gap: var(--space-24);
+}
+
+.about__social a {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-4);
+  font: var(--font-caption);
+  color: var(--color-text);
+}
+
+.about__image {
+  display: block;
+  flex: 0 0 336px;
+  width: 336px;
+  height: 448px;
+}
+
+.about__image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/********* CONTACT *********/
+.contact {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-48);
+  width: min(100%, 560px);
+}
+
+.contact__block {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-16);
+  text-align: center;
+}
+
+.contact__block h2 {
+  font: 400 40px/1.2 "Afacad Flux", sans-serif;
+  color: var(--color-text);
+}
+
+.contact__info {
+  font: var(--font-body-lg);
+  color: var(--color-text-second);
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-24);
+  width: min(100%, 480px);
+}
+
+.form__field__name__surname {
+  display: flex;
+  gap: var(--space-32);
+}
+
+.form__field {
+  display: flex;
+  flex: 1 1 0;
+  min-width: 0;
+  flex-direction: column;
+  gap: var(--space-8);
+}
+
+.form__field label {
+  font: 600 14px/20px "Afacad Flux", sans-serif;
+  color: var(--color-text);
+}
+
+.form__field input,
+.form__field textarea {
+  width: 100%;
+  min-height: 40px;
+  padding: var(--space-8) 0;
+  border: 0;
+  border-bottom: 1px solid var(--color-text);
+  border-radius: 0;
+  outline-color: var(--color-text-accent);
+  background: transparent;
+  color: var(--color-text);
+  font: var(--font-p);
+  resize: vertical;
+}
+
+.contact__required {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-16);
+}
+
+.contact__required span {
+  font: var(--font-caption);
+  color: var(--color-text-second);
+}
+
+.button__send {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-8);
+  padding: var(--space-8) var(--space-16);
+  border: 0;
+  border-radius: var(--radius-sm);
+  background: var(--color-text);
+  color: var(--color-text-inverse);
+  font: 600 14px/20px "Afacad Flux", sans-serif;
+  cursor: pointer;
+}
+
+@media (max-width: 800px) {
+  .about-page {
+    gap: var(--space-96);
+    padding: var(--space-32) var(--space-24) var(--space-64);
+  }
+
+  .about__block {
+    flex-direction: column;
+    align-items: center;
     gap: var(--space-32);
-    
-}
-.about__info{
-    display: flex;
-    flex-direction: column;
-}
-.about__title{
-    display: flex;
-    flex-direction: column;
-    gap:var(var(--space-16));
-    color: var(--color-text);
-}
-.about__name{
-    font: var(--font-h1);
-}
-.about__info__text{
+  }
 
-    display: flex;
-    flex-direction: column;
-    margin-top: 20px;
-    gap: var(--space-16);
-    color: var(--color-text);
-}
-.about__skills{
-    display: flex;
-    flex-direction: column;
-    padding: var(--space-32);
+  .about__info {
+    height: auto;
+    align-items: stretch;
     gap: var(--space-32);
+  }
 
+  .about__image {
+    order: -1;
+    flex-basis: auto;
+    width: min(100%, 336px);
+    height: auto;
+    aspect-ratio: 3 / 4;
+  }
 }
 
-.about__social{
-    display: flex;
-    gap: var(--space-32);
-    justify-content: center;
-
-}
-.about__icon{
-    display: flex;
-    justify-content: center;
+@media (max-width: 520px) {
+  .form__field__name__surname {
+    flex-direction: column;
     gap: var(--space-24);
+  }
 
-    
-}
-.about__image{
-    max-width: 300px;
-    flex: 1 0 300px;
-}
-
-/************************ CONTACT *****************************/
-
-.contact{
-    display: flex;
+  .contact__required {
+    align-items: flex-start;
     flex-direction: column;
-    align-items: center;
-        gap: var(--space-48);
-
-}
-.contact__block{
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-}
-.contact__info{
-
-}
-.form{
-    display: flex;
-    flex-direction: column;
-}
-
-.form__field__name__surname{
-    display: flex; 
-    gap: var(--space-32);
-
-}
-
-.form__field{
-    display: flex;
-    
-}
-.contact__required{
-    
-
-}
-.button__send{
-   
-
+  }
 }
